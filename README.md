@@ -1,80 +1,35 @@
-<div align="center">
+<p align="center">
+  <img src="./img/frog-ladder.png" width="29" alt="A pixel frog on a ladder" align="bottom" />
+  &nbsp;&nbsp;
+  <img src="./img/frog-standing.png" width="72" alt="Frog beside a rack of servers" align="bottom" />
+  &nbsp;
+  <img src="./img/crt.png" width="110" alt="Pixel art CRT monitor" align="bottom" />
+  &nbsp;&nbsp;
+  <img src="./img/couch.png" width="69" alt="A little pink couch" align="bottom" />
+</p>
 
-<!-- HEADER -->
+## Hi, I'm George :)
 
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│                                                                      │
-│   ███████╗██████╗  ██████╗  ██████╗ ███╗   ███╗ █████╗ ███╗   ██╗    │
-│   ██╔════╝██╔══██╗██╔═══██╗██╔════╝ ████╗ ████║██╔══██╗████╗  ██║    │
-│   █████╗  ██████╔╝██║   ██║██║  ███╗██╔████╔██║███████║██╔██╗ ██║    │
-│   ██╔══╝  ██╔══██╗██║   ██║██║   ██║██║╚██╔╝██║██╔══██║██║╚██╗██║    │
-│   ██║     ██║  ██║╚██████╔╝╚██████╔╝██║ ╚═╝ ██║██║  ██║██║ ╚████║    │
-│   ╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    │
-│                                                                      │
-│                        // george ferres  //                          │
-│                                                                      │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<sub>aka thelocalfrogman · aka river</sub>
 
-<!-- TERMINAL INTRO -->
+I'm a sysadmin and cybersecurity trainer from Victoria, Australia. I like Linux, open-source software, building things and tinkering with my homelab.
 
-```
-george@ferres:~$ whoami
+[Website](https://georgeferres.com) · [Consulting](https://ferressystems.com.au/) · [Email](mailto:georgeferres@proton.me) · [LinkedIn](https://linkedin.com/in/georgeferres)
 
-> Cyber Contractor @ Ferres Systems
-> Cyber security trainer @ TAFE
-> Homelab builder
-```
+### things i'm working on
 
-<!-- BADGES -->
-[![Ferres Systems](https://img.shields.io/badge/Ferres%20Systems-consulting-0d1117?style=for-the-badge&labelColor=161b22&logo=shieldsdotio&logoColor=00ff41)](https://ferressystems.com.au/)
-[![Proxmox](https://img.shields.io/badge/Proxmox-homelab-0d1117?style=for-the-badge&labelColor=161b22&logo=proxmox&logoColor=E57000)](https://github.com/thelocalfrogman/Homelabs-For-Hackers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0d1117?style=for-the-badge&labelColor=161b22&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/georgeferres)
+I'm currently building cybersecurity and cyber education tools.
 
-</div>
+- [Homelabs for Hackers](https://github.com/thelocalfrogman/Homelabs-For-Hackers) - a collection of guides for building your own cybersecurity lab with the equipment you already have. I've also had the chance to present this project at conferences around Australia.
+
+If you want to nerd out about homelabs or anything else, feel free to get in touch.
+
+<img src="./img/buttons/archlinux.gif" width="88" height="31" alt="Arch Linux" /> <img src="./img/buttons/button_ily_computer.gif" width="88" height="31" alt="I like computers" /> <img src="./img/buttons/best_viewed_with_eyes.gif" width="88" height="31" alt="Best viewed with eyes" />
 
 ---
 
-## 🌪 Homelabs for Hackers
+### AI disclosure
 
-> My flagship open source project... build a full **cyber range from scratch** using just a laptop.
+I use agents to assist with development on some of my projects. This sometimes involves Codex and Claude Code, although I prefer to run models like Qwen and Kimi locally where possible.
 
-Presented at conferences around Australia, this repo helps students, career-switchers and anyone else spin up realistic lab environments to give themselves hands-on cybersecurity training using the equipment they already have. Features GNS3, Proxmox-based virtualisation, and step-by-step guides to go from zero to homelab hacking ASAP!
-
-<div align="center">
-
-[![Homelabs for Hackers](https://img.shields.io/badge/⭐_check_it_out-Homelabs_for_Hackers-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=00ff41)](https://github.com/thelocalfrogman/Homelabs-For-Hackers)
-
-</div>
-
----
-
-## ⬀ GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=thelocalfrogman&theme=chartreuse-dark&background=0D1117&hide_border=true&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" height="170"/>
-
-<img src="https://raw.githubusercontent.com/thelocalfrogman/thelocalfrogman/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-### 𓅪 Get In Touch
-
-If you want to nerd out about homelabs or anything else, I'd love to hear from you :)
-
-[![Email](https://img.shields.io/badge/georgeferres%40proton.me-0d1117?style=for-the-badge&logo=microsoftoutlook&logoColor=00ff41)](mailto:georgeferres@proton.me)
-[![Website](https://img.shields.io/badge/georgeferres.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff41)](https://georgeferres.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/georgeferres)
-
-```
-george@ferres:~$ exit
-logout
-```
-
-</div>
+They're particularly useful for troubleshooting, research, QA, documentation and writing scripts. I'm not one to vibe code entire projects, but you can get a hell of a lot more done working with agents.
